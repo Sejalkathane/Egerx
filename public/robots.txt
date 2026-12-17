@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://egerx.in/sitemap.xml

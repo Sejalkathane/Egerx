@@ -1,0 +1,57 @@
+[
+  {
+    "id": "kafar",
+    "title": "Kafar",
+    "category": "Web Development",
+    "type": "Live Project",
+    "description": "Modern e-commerce experience for specialty coffee, featuring product showcase, cart, and checkout flow.",
+    "tags": ["React", "E-commerce", "Netlify"],
+    "url": "https://kafar.netlify.app/",
+    "featured": true,
+    "cover": "/workimage/Kafar.png"
+  },
+  {
+    "id": "jucify",
+    "title": "Jucify",
+    "category": "Web Development",
+    "type": "Live Project",
+    "description": "Fresh juice delivery service with subscription management, customizable plans, and real-time order tracking.",
+    "tags": ["React", "Subscription", "Netlify"],
+    "url": "https://jucify.netlify.app/",
+    "featured": true,
+    "cover": "/workimage/Jucify.png"
+  },
+  {
+    "id": "bookat",
+    "title": "Bookat",
+    "category": "AI & Chatbot Automation",
+    "type": "Live Project",
+    "description": "AI-powered chatbot for automated booking and customer interactions on WhatsApp and web.",
+    "tags": ["AI", "Chatbot", "WhatsApp", "Automation", "Netlify"],
+    "url": "https://bookat9.netlify.app/",
+    "featured": true,
+    "cover": "/workimage/Bookat.png"
+  },
+  {
+    "id": "salsad",
+    "title": "Salsad",
+    "category": "Web Development",
+    "type": "Live Project",
+    "description": "A vibrant salsa dance community platform with class schedules, instructor profiles, and event booking.",
+    "tags": ["React", "Tailwind CSS", "Netlify"],
+    "url": "https://salsad.netlify.app/",
+    "featured": true,
+    "cover": "/workimage/Salsad.png"
+  },
+  {
+    "id": "fix-club",
+    "title": "Fix Club",
+    "category": "Web Development",
+    "type": "Live Project",
+    "description": "Automotive repair marketplace connecting car owners with trusted mechanics, featuring booking and quotes.",
+    "tags": ["React", "Marketplace", "Netlify"],
+    "url": "https://fix-club.netlify.app/",
+    "featured": true,
+    "cover": "/workimage/Fix-club.png"
+  }
+]
